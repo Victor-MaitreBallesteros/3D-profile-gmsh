@@ -1,0 +1,11 @@
+# Ignorer les fichiers CAO générés
+*.step
+
+# Ignorer les dossiers cache de Python
+__pycache__/
+*.pyc
+
+# Ignorer les environnements virtuels
+.venv/
+venv/
+env/
